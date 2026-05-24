@@ -25,6 +25,11 @@ public class AppiumDriverExtensions {
             options.setAppPackage("com.abank.aplus_merchant.uat");
             options.setAppActivity("com.jits.mbanking.abank.partner.MainActivity");
 
+            options.setNoReset(true);    // 👈 IMPORTANT FIX
+            options.setFullReset(false);
+
+            Thread.sleep(5000);
+
             URL appiumServer = new URL("http://127.0.0.1:4723");
 
             // ✅ Create driver

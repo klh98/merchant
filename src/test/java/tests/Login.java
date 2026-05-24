@@ -3,10 +3,8 @@ package tests;
 import Utils.AppiumDriverExtensions;
 import io.appium.java_client.AppiumBy;
 import io.appium.java_client.AppiumDriver;
-import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+
 
 public class Login {
 
@@ -39,17 +37,15 @@ public class Login {
         WebElement loginLabel = appiumDriver.findElement(AppiumBy.accessibilityId("Login"));
         loginLabel.click();
 
+        // enter password field
+
+
+
         //back key
 //        WebElement backKey = appiumDriver.findElement(
 //                AppiumBy.xpath("//android.widget.ImageView")
 //        );
 //        backKey.click();
-
-        //password
-//        WebElement password = appiumDriver.findElement(
-//                AppiumBy.xpath("(//android.widget.EditText)")
-//        );
-//        password.sendKeys("112233");
 
         //settlement
 //        WebElement settlement = appiumDriver.findElement(

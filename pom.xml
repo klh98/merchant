@@ -27,6 +27,13 @@
             <artifactId>selenium-java</artifactId>
             <version>4.18.1</version>
         </dependency>
+
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.10.2</version>
+        </dependency>
+
     </dependencies>
 
     <dependencyManagement>
@@ -41,6 +48,5 @@
             </dependency>
         </dependencies>
     </dependencyManagement>
-
 
 </project>
